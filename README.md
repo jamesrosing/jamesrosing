@@ -20,7 +20,7 @@ One question runs through the work: when may a person act on what an AI says abo
 
 ## Start here
 
-These three are public. You can read all of them and run the code.
+These three are public.
 
 ### [LITMUS](https://github.com/jamesrosing/litmus): the rule
 
@@ -34,7 +34,7 @@ A benchmark of 50 synthetic insurance denials. Three Meta models draft the physi
 
 - **What held.** The gate caught 8,602 of 8,602 injected hard corruptions (wrong numbers, dates, codes, sides, and quotes). Agreement with the grading key was 44 to 50 of 50 in each of nine runs.
 - **What did not.** One draft passed on a case the chart did not support: every quoted word was real, and the criterion was still not met. The gate caught none of 2,382 changes that flipped a negation or swapped a pronoun.
-- **A failure I found and fixed.** The phrase "right back to baseline" in a note let an invented right-shoulder finding pass. The [ledger](https://github.com/jamesrosing/your-procedure-is-denied/blob/main/NEW-WORK.md) records the error, the fix, and the tests.
+- **A failure found in review and fixed.** The phrase "right back to baseline" in a note let an invented right-shoulder finding pass. The [ledger](https://github.com/jamesrosing/your-procedure-is-denied/blob/main/NEW-WORK.md) records the error, the fix, and the tests.
 
 [Live replay](https://demo.hemeehr.com) · [Preprint](https://doi.org/10.5281/zenodo.24000088)
 
